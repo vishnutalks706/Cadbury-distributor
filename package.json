@@ -1,0 +1,22 @@
+{
+  "name": "cadbury-distributor-control-v1",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Daily Operations Control v1 for an FMCG distributor.",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "node --test tests/*.test.js",
+    "reset": "node src/reset-data.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  },
+  "devDependencies": {
+    "dotenv": "^17.4.2"
+  }
+}

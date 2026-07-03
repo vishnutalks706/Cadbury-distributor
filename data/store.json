@@ -1,0 +1,1138 @@
+{
+  "organizations": [
+    {
+      "id": "org_demo",
+      "name": "Demo Cadbury Distributor",
+      "created_at": "2026-07-02T11:28:04.551Z"
+    }
+  ],
+  "counters": {
+    "users": 8,
+    "employees": 7,
+    "routes": 2,
+    "vehicles": 2,
+    "daily_assignments": 3,
+    "products": 4,
+    "attendance_events": 1,
+    "route_sessions": 1,
+    "stock_movements": 2,
+    "delivery_stops": 1,
+    "collections": 1,
+    "returns": 0,
+    "cash_handovers": 1,
+    "expenses": 0,
+    "problems": 0,
+    "exceptions": 0,
+    "daily_closings": 1,
+    "audit_events": 21,
+    "retailers": 5
+  },
+  "users": [
+    {
+      "id": "user_0001",
+      "organization_id": "org_demo",
+      "name": "Owner",
+      "login": "owner@demo.local",
+      "password_hash": "demo_seed_salt:7fb38332c05554c577625bd9cc8aa52194698ad64f7bd071e3ed75a2a49fa3ad",
+      "role": "owner",
+      "employee_id": "emp_0001",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "user_0002",
+      "organization_id": "org_demo",
+      "name": "Supervisor",
+      "login": "supervisor@demo.local",
+      "password_hash": "demo_seed_salt:7fb38332c05554c577625bd9cc8aa52194698ad64f7bd071e3ed75a2a49fa3ad",
+      "role": "supervisor",
+      "employee_id": "emp_0002",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "user_0003",
+      "organization_id": "org_demo",
+      "name": "Cashier",
+      "login": "cashier@demo.local",
+      "password_hash": "demo_seed_salt:7fb38332c05554c577625bd9cc8aa52194698ad64f7bd071e3ed75a2a49fa3ad",
+      "role": "cashier",
+      "employee_id": "emp_0003",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "user_0004",
+      "organization_id": "org_demo",
+      "name": "Ramesh Employee",
+      "login": "employee@demo.local",
+      "password_hash": "demo_seed_salt:7fb38332c05554c577625bd9cc8aa52194698ad64f7bd071e3ed75a2a49fa3ad",
+      "role": "employee",
+      "employee_id": "emp_0004",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "user_0005",
+      "organization_id": "org_demo",
+      "name": "Sanjay Salesperson",
+      "login": "salesperson@demo.local",
+      "password_hash": "demo_seed_salt:7fb38332c05554c577625bd9cc8aa52194698ad64f7bd071e3ed75a2a49fa3ad",
+      "role": "employee",
+      "employee_id": "emp_0005",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "user_0006",
+      "organization_id": "org_demo",
+      "name": "Test Driver",
+      "login": "testdriver@demo.local",
+      "password_hash": "4d3446238a0332ca079342b9:937d58a708a832420c2d5d2aaf8cd30fbad38b92522eb5183e848ac24eab14dc",
+      "role": "employee",
+      "employee_id": "emp_0006",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.718Z"
+    },
+    {
+      "id": "user_0007",
+      "organization_id": "org_demo",
+      "name": "Sandeep",
+      "login": "ironman70579@gmail.com",
+      "password_hash": "87a876e2c4326d779a2275b5:c5c95c76760f4123a81247a104161526dcc0762432732c694ba2d4ad8a23623b",
+      "role": "owner",
+      "employee_id": "emp_0007",
+      "active": true,
+      "created_at": "2026-07-03T15:23:56.814Z"
+    },
+    {
+      "id": "user_0008",
+      "organization_id": "org_demo",
+      "name": "Ramesh",
+      "login": "ramesh@gmail.com",
+      "password_hash": "0b0b749ef39a934245cc07f2:fcece7458e6eac1862055d78e077380176b37efc3c3e297c5c08a0377f85b6ca",
+      "role": "supervisor",
+      "employee_id": "c3775651-4f82-440c-8522-dd15304b4c85",
+      "active": true,
+      "created_at": "2026-07-03T15:25:18.713Z"
+    }
+  ],
+  "employees": [
+    {
+      "id": "emp_0001",
+      "organization_id": "org_demo",
+      "name": "Owner",
+      "phone": "9876543200",
+      "role_type": "owner",
+      "status": "active",
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "emp_0002",
+      "organization_id": "org_demo",
+      "name": "Supervisor",
+      "phone": "9876543220",
+      "role_type": "supervisor",
+      "status": "active",
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "emp_0003",
+      "organization_id": "org_demo",
+      "name": "Cashier",
+      "phone": "9876543221",
+      "role_type": "cashier",
+      "status": "active",
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "emp_0004",
+      "organization_id": "org_demo",
+      "name": "Ramesh Employee",
+      "phone": "9876543210",
+      "role_type": "driver",
+      "status": "active",
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "emp_0005",
+      "organization_id": "org_demo",
+      "name": "Sanjay Salesperson",
+      "phone": "9876543215",
+      "role_type": "salesperson",
+      "status": "active",
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "emp_0006",
+      "organization_id": "org_demo",
+      "name": "Test Driver",
+      "phone": "8888888888",
+      "role_type": "driver",
+      "status": "active",
+      "created_at": "2026-07-02T11:28:04.682Z"
+    },
+    {
+      "id": "emp_0007",
+      "organization_id": "org_demo",
+      "name": "Sandeep",
+      "phone": "8309587450",
+      "role_type": "owner",
+      "status": "active",
+      "created_at": "2026-07-03T15:23:56.788Z"
+    }
+  ],
+  "routes": [
+    {
+      "id": "route_0001",
+      "organization_id": "org_demo",
+      "name": "Bowenpally Route",
+      "area": "Bowenpally",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "route_0002",
+      "organization_id": "org_demo",
+      "name": "Dilshuknagar",
+      "area": "South",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.684Z"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle_0001",
+      "organization_id": "org_demo",
+      "name": "Auto 1",
+      "registration_number": "TS08-DEMO-001",
+      "vehicle_type": "auto",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "vehicle_0002",
+      "organization_id": "org_demo",
+      "name": "Tata Ace",
+      "registration_number": "TS09XX1234",
+      "vehicle_type": "mini-truck",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.686Z"
+    }
+  ],
+  "organization_profile": {
+    "organization_id": "org_demo",
+    "distributor_name": "Sandeep",
+    "business_notes": "Daily operations and reconciliation layer for a Cadbury/Mondelez-style distributor.",
+    "operating_language": "auto, coverage, case, box, packet, piece, cash handover, UPI pending, returns/quarantine, stock difference",
+    "cash_handover_rule": "Driver submits cash handover after market work; cashier verifies before supervisor closing.",
+    "upi_verification_rule": "UPI is recorded by driver and stays pending until office verifies it manually.",
+    "updated_at": "2026-07-03T15:23:56.788Z"
+  },
+  "products": [
+    {
+      "id": "prod_0001",
+      "organization_id": "org_demo",
+      "name": "Cadbury Dairy Milk Silk",
+      "sku_code": "SILK-DEMO",
+      "aliases": [
+        "Milk Silk",
+        "Silk",
+        "MS"
+      ],
+      "default_unit": "box",
+      "pack_size": "demo assorted box",
+      "storage_zone": "AC",
+      "default_price": 240000,
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "prod_0002",
+      "organization_id": "org_demo",
+      "name": "Cadbury Dairy Milk",
+      "sku_code": "DM-DEMO",
+      "aliases": [
+        "Dairy Milk",
+        "DM"
+      ],
+      "default_unit": "case",
+      "pack_size": "demo case",
+      "storage_zone": "AC",
+      "default_price": 120000,
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "prod_0003",
+      "organization_id": "org_demo",
+      "name": "Oreo Biscuits",
+      "sku_code": "OREO-DEMO",
+      "aliases": [
+        "Oreo",
+        "Biscuit"
+      ],
+      "default_unit": "case",
+      "pack_size": "demo biscuit case",
+      "storage_zone": "shaded",
+      "default_price": 90000,
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "prod_0004",
+      "organization_id": "org_demo",
+      "name": "Cadbury Silk",
+      "sku_code": "",
+      "aliases": [],
+      "default_unit": "box",
+      "pack_size": "",
+      "storage_zone": "AC",
+      "default_price": 15000,
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.688Z"
+    }
+  ],
+  "daily_assignments": [
+    {
+      "id": "assign_0001",
+      "organization_id": "org_demo",
+      "date": "2026-07-02",
+      "route_id": "route_0001",
+      "coverage_name": "Bowenpally coverage",
+      "coverage_notes": "Flexible market coverage for Auto 1.",
+      "vehicle_id": "vehicle_0001",
+      "assigned_employee_id": "emp_0004",
+      "helper_employee_id": null,
+      "supervisor_id": "emp_0002",
+      "collection_target_amount": 0,
+      "status": "planned",
+      "packages_confirmed_at": null,
+      "packages_confirmed_by": null,
+      "notes": "Seed assignment for the V1 dispatch loop.",
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "assign_0002",
+      "organization_id": "org_demo",
+      "date": "2026-07-02",
+      "route_id": "route_0001",
+      "coverage_name": "Bowenpally coverage",
+      "coverage_notes": "Booking market coverage.",
+      "vehicle_id": "vehicle_0001",
+      "assigned_employee_id": "emp_0005",
+      "helper_employee_id": null,
+      "supervisor_id": "emp_0002",
+      "collection_target_amount": 50000,
+      "status": "planned",
+      "packages_confirmed_at": null,
+      "packages_confirmed_by": null,
+      "notes": "Seed salesperson assignment.",
+      "created_at": "2026-07-02T11:28:04.551Z"
+    },
+    {
+      "id": "assign_0003",
+      "organization_id": "org_demo",
+      "date": "2026-07-02",
+      "route_id": "route_0002",
+      "coverage_name": "Dilshuknagar",
+      "coverage_notes": "Morning run",
+      "vehicle_id": "vehicle_0002",
+      "assigned_employee_id": "emp_0006",
+      "helper_employee_id": null,
+      "supervisor_id": "emp_0002",
+      "collection_target_amount": 500000,
+      "status": "closed_clean",
+      "packages_confirmed_at": "2026-07-02T11:28:04.747Z",
+      "packages_confirmed_by": "user_0006",
+      "notes": "Morning run",
+      "created_at": "2026-07-02T11:28:04.691Z"
+    }
+  ],
+  "retailers": [
+    {
+      "id": "ret_0001",
+      "organization_id": "org_demo",
+      "route_id": "route_0001",
+      "name": "Super Value Mart",
+      "address": "Bowenpally Main Rd, #12",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z",
+      "aliases": []
+    },
+    {
+      "id": "ret_0002",
+      "organization_id": "org_demo",
+      "route_id": "route_0001",
+      "name": "Lakshmi Provision Store",
+      "address": "Cross Rd, Near Temple",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z",
+      "aliases": []
+    },
+    {
+      "id": "ret_0003",
+      "organization_id": "org_demo",
+      "route_id": "route_0001",
+      "name": "Balaji Kirana & General",
+      "address": "Street 4, Lane 2",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z",
+      "aliases": []
+    },
+    {
+      "id": "ret_0004",
+      "organization_id": "org_demo",
+      "route_id": "route_0001",
+      "name": "Sai Provision Store",
+      "address": "Market Yard, #5",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z",
+      "aliases": []
+    },
+    {
+      "id": "ret_0005",
+      "organization_id": "org_demo",
+      "route_id": "route_0001",
+      "name": "Raju Sweets & Snacks",
+      "address": "Main Rd, Opp Bus Stop",
+      "active": true,
+      "created_at": "2026-07-02T11:28:04.551Z",
+      "aliases": []
+    }
+  ],
+  "attendance_events": [
+    {
+      "id": "att_0001",
+      "organization_id": "org_demo",
+      "employee_id": "emp_0006",
+      "date": "2026-07-02",
+      "status": "present",
+      "timestamp": "2026-07-02T11:28:04.745Z",
+      "created_by": "user_0006",
+      "notes": ""
+    }
+  ],
+  "route_sessions": [
+    {
+      "id": "session_0001",
+      "organization_id": "org_demo",
+      "assignment_id": "assign_0003",
+      "started_at": "2026-07-02T11:28:04.747Z",
+      "ended_at": "2026-07-02T11:28:04.750Z",
+      "started_by": "user_0006",
+      "ended_by": "user_0006",
+      "status": "ended"
+    }
+  ],
+  "stock_movements": [
+    {
+      "id": "stock_0001",
+      "organization_id": "org_demo",
+      "movement_type": "loaded_to_dispatch",
+      "assignment_id": "assign_0003",
+      "product_id": "prod_0004",
+      "product_description": "Cadbury Silk",
+      "quantity": 10,
+      "unit": "case",
+      "value": 15000,
+      "source_ref": "",
+      "storage_zone": "AC",
+      "actor_id": "user_0006",
+      "notes": "",
+      "created_at": "2026-07-02T11:28:04.747Z"
+    },
+    {
+      "id": "stock_0002",
+      "organization_id": "org_demo",
+      "movement_type": "delivered_to_shop",
+      "assignment_id": "assign_0003",
+      "product_id": "prod_0004",
+      "product_description": "Cadbury Silk",
+      "quantity": 10,
+      "unit": "case",
+      "value": 1500000,
+      "source_ref": "stop_0001",
+      "storage_zone": "AC",
+      "actor_id": "user_0006",
+      "notes": "Delivery stop: Lucky Store",
+      "created_at": "2026-07-02T11:28:04.748Z"
+    }
+  ],
+  "delivery_stops": [
+    {
+      "id": "stop_0001",
+      "organization_id": "org_demo",
+      "assignment_id": "assign_0003",
+      "employee_id": "emp_0006",
+      "retailer_id": null,
+      "retailer_name": "Lucky Store",
+      "delivery_status": "delivered",
+      "product_id": "prod_0004",
+      "product_description": "Cadbury Silk",
+      "packages_delivered_count": 10,
+      "unit": "case",
+      "delivered_value": 15000,
+      "notes": "",
+      "created_at": "2026-07-02T11:28:04.748Z"
+    }
+  ],
+  "collections": [
+    {
+      "id": "coll_0001",
+      "organization_id": "org_demo",
+      "assignment_id": "assign_0003",
+      "employee_id": "emp_0006",
+      "retailer_id": null,
+      "retailer_name": "Lucky Store",
+      "amount": 150000,
+      "payment_method": "cash",
+      "status": "cash_verified",
+      "proof_file_id": null,
+      "proof_note": "",
+      "notes": "",
+      "created_at": "2026-07-02T11:28:04.748Z"
+    }
+  ],
+  "returns": [],
+  "cash_handovers": [
+    {
+      "id": "cash_0001",
+      "organization_id": "org_demo",
+      "assignment_id": "assign_0003",
+      "employee_id": "emp_0006",
+      "cashier_id": "emp_0003",
+      "reported_amount": 150000,
+      "received_amount": 150000,
+      "difference_amount": 0,
+      "status": "verified_matched",
+      "notes": "",
+      "created_at": "2026-07-02T11:28:04.750Z",
+      "verified_at": "2026-07-02T11:28:04.751Z"
+    }
+  ],
+  "expenses": [],
+  "problems": [],
+  "exceptions": [],
+  "daily_closings": [
+    {
+      "id": "close_0001",
+      "organization_id": "org_demo",
+      "assignment_id": "assign_0003",
+      "closed_by": "user_0002",
+      "status": "closed_clean",
+      "summary_json": {
+        "collectionsReported": 150000,
+        "cashReported": 150000,
+        "cashVerified": 150000,
+        "cashPending": 0,
+        "upiPending": 0,
+        "chequePending": 0,
+        "creditRecorded": 0,
+        "expenseSubmitted": 0,
+        "expenseApproved": 0,
+        "expensePending": 0,
+        "openProblems": 0,
+        "openExceptions": 0,
+        "cashMismatch": 0,
+        "pendingHandovers": 0,
+        "deliveryStops": 1,
+        "returnsReported": 0,
+        "pendingReturns": 0,
+        "stock": {
+          "loaded": {
+            "case": 10
+          },
+          "delivered": {
+            "case": 10
+          },
+          "returned": {},
+          "difference": {
+            "case": 0
+          },
+          "hasDifference": false
+        },
+        "canCloseClean": true
+      },
+      "notes": "all good",
+      "created_at": "2026-07-02T11:28:04.753Z"
+    }
+  ],
+  "audit_events": [
+    {
+      "id": "audit_0001",
+      "organization_id": "org_demo",
+      "actor_id": "user_0001",
+      "action": "employee_created",
+      "entity_type": "employee",
+      "entity_id": "emp_0006",
+      "before_json": null,
+      "after_json": {
+        "id": "emp_0006",
+        "organization_id": "org_demo",
+        "name": "Test Driver",
+        "phone": "8888888888",
+        "role_type": "driver",
+        "status": "active",
+        "created_at": "2026-07-02T11:28:04.682Z"
+      },
+      "created_at": "2026-07-02T11:28:04.682Z"
+    },
+    {
+      "id": "audit_0002",
+      "organization_id": "org_demo",
+      "actor_id": "user_0001",
+      "action": "route_created",
+      "entity_type": "route",
+      "entity_id": "route_0002",
+      "before_json": null,
+      "after_json": {
+        "id": "route_0002",
+        "organization_id": "org_demo",
+        "name": "Dilshuknagar",
+        "area": "South",
+        "active": true,
+        "created_at": "2026-07-02T11:28:04.684Z"
+      },
+      "created_at": "2026-07-02T11:28:04.684Z"
+    },
+    {
+      "id": "audit_0003",
+      "organization_id": "org_demo",
+      "actor_id": "user_0001",
+      "action": "vehicle_created",
+      "entity_type": "vehicle",
+      "entity_id": "vehicle_0002",
+      "before_json": null,
+      "after_json": {
+        "id": "vehicle_0002",
+        "organization_id": "org_demo",
+        "name": "Tata Ace",
+        "registration_number": "TS09XX1234",
+        "vehicle_type": "mini-truck",
+        "active": true,
+        "created_at": "2026-07-02T11:28:04.686Z"
+      },
+      "created_at": "2026-07-02T11:28:04.686Z"
+    },
+    {
+      "id": "audit_0004",
+      "organization_id": "org_demo",
+      "actor_id": "user_0001",
+      "action": "product_created",
+      "entity_type": "product",
+      "entity_id": "prod_0004",
+      "before_json": null,
+      "after_json": {
+        "id": "prod_0004",
+        "organization_id": "org_demo",
+        "name": "Cadbury Silk",
+        "sku_code": "",
+        "aliases": [],
+        "default_unit": "box",
+        "pack_size": "",
+        "storage_zone": "AC",
+        "default_price": 15000,
+        "active": true,
+        "created_at": "2026-07-02T11:28:04.688Z"
+      },
+      "created_at": "2026-07-02T11:28:04.688Z"
+    },
+    {
+      "id": "audit_0005",
+      "organization_id": "org_demo",
+      "actor_id": "user_0002",
+      "action": "assignment_created",
+      "entity_type": "daily_assignment",
+      "entity_id": "assign_0003",
+      "before_json": null,
+      "after_json": {
+        "id": "assign_0003",
+        "organization_id": "org_demo",
+        "date": "2026-07-02",
+        "route_id": "route_0002",
+        "coverage_name": "Dilshuknagar",
+        "coverage_notes": "Morning run",
+        "vehicle_id": "vehicle_0002",
+        "assigned_employee_id": "emp_0006",
+        "helper_employee_id": null,
+        "supervisor_id": "emp_0002",
+        "collection_target_amount": 500000,
+        "status": "planned",
+        "packages_confirmed_at": null,
+        "packages_confirmed_by": null,
+        "notes": "Morning run",
+        "created_at": "2026-07-02T11:28:04.691Z"
+      },
+      "created_at": "2026-07-02T11:28:04.691Z"
+    },
+    {
+      "id": "audit_0006",
+      "organization_id": "org_demo",
+      "actor_id": "user_0001",
+      "action": "user_created",
+      "entity_type": "user",
+      "entity_id": "user_0006",
+      "before_json": null,
+      "after_json": {
+        "id": "user_0006",
+        "organization_id": "org_demo",
+        "name": "Test Driver",
+        "login": "testdriver@demo.local",
+        "password_hash": "[hidden]",
+        "role": "employee",
+        "employee_id": "emp_0006",
+        "active": true,
+        "created_at": "2026-07-02T11:28:04.718Z"
+      },
+      "created_at": "2026-07-02T11:28:04.718Z"
+    },
+    {
+      "id": "audit_0007",
+      "organization_id": "org_demo",
+      "actor_id": "user_0006",
+      "action": "attendance_marked",
+      "entity_type": "attendance_event",
+      "entity_id": "att_0001",
+      "before_json": null,
+      "after_json": {
+        "id": "att_0001",
+        "organization_id": "org_demo",
+        "employee_id": "emp_0006",
+        "date": "2026-07-02",
+        "status": "present",
+        "timestamp": "2026-07-02T11:28:04.745Z",
+        "created_by": "user_0006",
+        "notes": ""
+      },
+      "created_at": "2026-07-02T11:28:04.745Z"
+    },
+    {
+      "id": "audit_0008",
+      "organization_id": "org_demo",
+      "actor_id": "user_0006",
+      "action": "stock_movement_recorded",
+      "entity_type": "stock_movement",
+      "entity_id": "stock_0001",
+      "before_json": null,
+      "after_json": {
+        "id": "stock_0001",
+        "organization_id": "org_demo",
+        "movement_type": "loaded_to_dispatch",
+        "assignment_id": "assign_0003",
+        "product_id": "prod_0004",
+        "product_description": "Cadbury Silk",
+        "quantity": 10,
+        "unit": "case",
+        "value": 15000,
+        "source_ref": "",
+        "storage_zone": "AC",
+        "actor_id": "user_0006",
+        "notes": "",
+        "created_at": "2026-07-02T11:28:04.747Z"
+      },
+      "created_at": "2026-07-02T11:28:04.747Z"
+    },
+    {
+      "id": "audit_0009",
+      "organization_id": "org_demo",
+      "actor_id": "user_0006",
+      "action": "packages_confirmed",
+      "entity_type": "daily_assignment",
+      "entity_id": "assign_0003",
+      "before_json": {
+        "id": "assign_0003",
+        "organization_id": "org_demo",
+        "date": "2026-07-02",
+        "route_id": "route_0002",
+        "coverage_name": "Dilshuknagar",
+        "coverage_notes": "Morning run",
+        "vehicle_id": "vehicle_0002",
+        "assigned_employee_id": "emp_0006",
+        "helper_employee_id": null,
+        "supervisor_id": "emp_0002",
+        "collection_target_amount": 500000,
+        "status": "planned",
+        "packages_confirmed_at": null,
+        "packages_confirmed_by": null,
+        "notes": "Morning run",
+        "created_at": "2026-07-02T11:28:04.691Z"
+      },
+      "after_json": {
+        "id": "assign_0003",
+        "organization_id": "org_demo",
+        "date": "2026-07-02",
+        "route_id": "route_0002",
+        "coverage_name": "Dilshuknagar",
+        "coverage_notes": "Morning run",
+        "vehicle_id": "vehicle_0002",
+        "assigned_employee_id": "emp_0006",
+        "helper_employee_id": null,
+        "supervisor_id": "emp_0002",
+        "collection_target_amount": 500000,
+        "status": "planned",
+        "packages_confirmed_at": "2026-07-02T11:28:04.747Z",
+        "packages_confirmed_by": "user_0006",
+        "notes": "Morning run",
+        "created_at": "2026-07-02T11:28:04.691Z"
+      },
+      "created_at": "2026-07-02T11:28:04.747Z"
+    },
+    {
+      "id": "audit_0010",
+      "organization_id": "org_demo",
+      "actor_id": "user_0006",
+      "action": "dispatch_started",
+      "entity_type": "daily_assignment",
+      "entity_id": "assign_0003",
+      "before_json": {
+        "id": "assign_0003",
+        "organization_id": "org_demo",
+        "date": "2026-07-02",
+        "route_id": "route_0002",
+        "coverage_name": "Dilshuknagar",
+        "coverage_notes": "Morning run",
+        "vehicle_id": "vehicle_0002",
+        "assigned_employee_id": "emp_0006",
+        "helper_employee_id": null,
+        "supervisor_id": "emp_0002",
+        "collection_target_amount": 500000,
+        "status": "planned",
+        "packages_confirmed_at": "2026-07-02T11:28:04.747Z",
+        "packages_confirmed_by": "user_0006",
+        "notes": "Morning run",
+        "created_at": "2026-07-02T11:28:04.691Z"
+      },
+      "after_json": {
+        "id": "assign_0003",
+        "organization_id": "org_demo",
+        "date": "2026-07-02",
+        "route_id": "route_0002",
+        "coverage_name": "Dilshuknagar",
+        "coverage_notes": "Morning run",
+        "vehicle_id": "vehicle_0002",
+        "assigned_employee_id": "emp_0006",
+        "helper_employee_id": null,
+        "supervisor_id": "emp_0002",
+        "collection_target_amount": 500000,
+        "status": "active",
+        "packages_confirmed_at": "2026-07-02T11:28:04.747Z",
+        "packages_confirmed_by": "user_0006",
+        "notes": "Morning run",
+        "created_at": "2026-07-02T11:28:04.691Z"
+      },
+      "created_at": "2026-07-02T11:28:04.747Z"
+    },
+    {
+      "id": "audit_0011",
+      "organization_id": "org_demo",
+      "actor_id": "user_0006",
+      "action": "delivery_stop_recorded",
+      "entity_type": "delivery_stop",
+      "entity_id": "stop_0001",
+      "before_json": null,
+      "after_json": {
+        "id": "stop_0001",
+        "organization_id": "org_demo",
+        "assignment_id": "assign_0003",
+        "employee_id": "emp_0006",
+        "retailer_id": null,
+        "retailer_name": "Lucky Store",
+        "delivery_status": "delivered",
+        "product_id": "prod_0004",
+        "product_description": "Cadbury Silk",
+        "packages_delivered_count": 10,
+        "unit": "case",
+        "delivered_value": 15000,
+        "notes": "",
+        "created_at": "2026-07-02T11:28:04.748Z"
+      },
+      "created_at": "2026-07-02T11:28:04.748Z"
+    },
+    {
+      "id": "audit_0012",
+      "organization_id": "org_demo",
+      "actor_id": "user_0006",
+      "action": "stock_movement_recorded",
+      "entity_type": "stock_movement",
+      "entity_id": "stock_0002",
+      "before_json": null,
+      "after_json": {
+        "id": "stock_0002",
+        "organization_id": "org_demo",
+        "movement_type": "delivered_to_shop",
+        "assignment_id": "assign_0003",
+        "product_id": "prod_0004",
+        "product_description": "Cadbury Silk",
+        "quantity": 10,
+        "unit": "case",
+        "value": 1500000,
+        "source_ref": "stop_0001",
+        "storage_zone": "AC",
+        "actor_id": "user_0006",
+        "notes": "Delivery stop: Lucky Store",
+        "created_at": "2026-07-02T11:28:04.748Z"
+      },
+      "created_at": "2026-07-02T11:28:04.748Z"
+    },
+    {
+      "id": "audit_0013",
+      "organization_id": "org_demo",
+      "actor_id": "user_0006",
+      "action": "collection_recorded",
+      "entity_type": "collection",
+      "entity_id": "coll_0001",
+      "before_json": null,
+      "after_json": {
+        "id": "coll_0001",
+        "organization_id": "org_demo",
+        "assignment_id": "assign_0003",
+        "employee_id": "emp_0006",
+        "retailer_id": null,
+        "retailer_name": "Lucky Store",
+        "amount": 150000,
+        "payment_method": "cash",
+        "status": "cash_pending_handover",
+        "proof_file_id": null,
+        "proof_note": "",
+        "notes": "",
+        "created_at": "2026-07-02T11:28:04.748Z"
+      },
+      "created_at": "2026-07-02T11:28:04.748Z"
+    },
+    {
+      "id": "audit_0014",
+      "organization_id": "org_demo",
+      "actor_id": "user_0006",
+      "action": "shop_stop_recorded",
+      "entity_type": "daily_assignment",
+      "entity_id": "assign_0003",
+      "before_json": null,
+      "after_json": {
+        "retailer_name": "Lucky Store",
+        "delivery_status": "delivered",
+        "delivery_stop_ids": [
+          "stop_0001"
+        ],
+        "collection_ids": [
+          "coll_0001"
+        ],
+        "return_ids": [],
+        "problem_ids": []
+      },
+      "created_at": "2026-07-02T11:28:04.748Z"
+    },
+    {
+      "id": "audit_0015",
+      "organization_id": "org_demo",
+      "actor_id": "user_0006",
+      "action": "cash_handover_submitted",
+      "entity_type": "cash_handover",
+      "entity_id": "cash_0001",
+      "before_json": null,
+      "after_json": {
+        "id": "cash_0001",
+        "organization_id": "org_demo",
+        "assignment_id": "assign_0003",
+        "employee_id": "emp_0006",
+        "cashier_id": null,
+        "reported_amount": 150000,
+        "received_amount": null,
+        "difference_amount": null,
+        "status": "submitted",
+        "notes": "",
+        "created_at": "2026-07-02T11:28:04.750Z",
+        "verified_at": null
+      },
+      "created_at": "2026-07-02T11:28:04.750Z"
+    },
+    {
+      "id": "audit_0016",
+      "organization_id": "org_demo",
+      "actor_id": "user_0006",
+      "action": "dispatch_ended",
+      "entity_type": "daily_assignment",
+      "entity_id": "assign_0003",
+      "before_json": {
+        "id": "assign_0003",
+        "organization_id": "org_demo",
+        "date": "2026-07-02",
+        "route_id": "route_0002",
+        "coverage_name": "Dilshuknagar",
+        "coverage_notes": "Morning run",
+        "vehicle_id": "vehicle_0002",
+        "assigned_employee_id": "emp_0006",
+        "helper_employee_id": null,
+        "supervisor_id": "emp_0002",
+        "collection_target_amount": 500000,
+        "status": "active",
+        "packages_confirmed_at": "2026-07-02T11:28:04.747Z",
+        "packages_confirmed_by": "user_0006",
+        "notes": "Morning run",
+        "created_at": "2026-07-02T11:28:04.691Z"
+      },
+      "after_json": {
+        "id": "assign_0003",
+        "organization_id": "org_demo",
+        "date": "2026-07-02",
+        "route_id": "route_0002",
+        "coverage_name": "Dilshuknagar",
+        "coverage_notes": "Morning run",
+        "vehicle_id": "vehicle_0002",
+        "assigned_employee_id": "emp_0006",
+        "helper_employee_id": null,
+        "supervisor_id": "emp_0002",
+        "collection_target_amount": 500000,
+        "status": "ended",
+        "packages_confirmed_at": "2026-07-02T11:28:04.747Z",
+        "packages_confirmed_by": "user_0006",
+        "notes": "Morning run",
+        "created_at": "2026-07-02T11:28:04.691Z"
+      },
+      "created_at": "2026-07-02T11:28:04.750Z"
+    },
+    {
+      "id": "audit_0017",
+      "organization_id": "org_demo",
+      "actor_id": "user_0003",
+      "action": "cash_handover_verified",
+      "entity_type": "cash_handover",
+      "entity_id": "cash_0001",
+      "before_json": {
+        "id": "cash_0001",
+        "organization_id": "org_demo",
+        "assignment_id": "assign_0003",
+        "employee_id": "emp_0006",
+        "cashier_id": null,
+        "reported_amount": 150000,
+        "received_amount": null,
+        "difference_amount": null,
+        "status": "submitted",
+        "notes": "",
+        "created_at": "2026-07-02T11:28:04.750Z",
+        "verified_at": null
+      },
+      "after_json": {
+        "id": "cash_0001",
+        "organization_id": "org_demo",
+        "assignment_id": "assign_0003",
+        "employee_id": "emp_0006",
+        "cashier_id": "emp_0003",
+        "reported_amount": 150000,
+        "received_amount": 150000,
+        "difference_amount": 0,
+        "status": "verified_matched",
+        "notes": "",
+        "created_at": "2026-07-02T11:28:04.750Z",
+        "verified_at": "2026-07-02T11:28:04.751Z"
+      },
+      "created_at": "2026-07-02T11:28:04.751Z"
+    },
+    {
+      "id": "audit_0018",
+      "organization_id": "org_demo",
+      "actor_id": "user_0002",
+      "action": "dispatch_closed",
+      "entity_type": "daily_assignment",
+      "entity_id": "assign_0003",
+      "before_json": {
+        "id": "assign_0003",
+        "organization_id": "org_demo",
+        "date": "2026-07-02",
+        "route_id": "route_0002",
+        "coverage_name": "Dilshuknagar",
+        "coverage_notes": "Morning run",
+        "vehicle_id": "vehicle_0002",
+        "assigned_employee_id": "emp_0006",
+        "helper_employee_id": null,
+        "supervisor_id": "emp_0002",
+        "collection_target_amount": 500000,
+        "status": "ended",
+        "packages_confirmed_at": "2026-07-02T11:28:04.747Z",
+        "packages_confirmed_by": "user_0006",
+        "notes": "Morning run",
+        "created_at": "2026-07-02T11:28:04.691Z"
+      },
+      "after_json": {
+        "id": "assign_0003",
+        "organization_id": "org_demo",
+        "date": "2026-07-02",
+        "route_id": "route_0002",
+        "coverage_name": "Dilshuknagar",
+        "coverage_notes": "Morning run",
+        "vehicle_id": "vehicle_0002",
+        "assigned_employee_id": "emp_0006",
+        "helper_employee_id": null,
+        "supervisor_id": "emp_0002",
+        "collection_target_amount": 500000,
+        "status": "closed_clean",
+        "packages_confirmed_at": "2026-07-02T11:28:04.747Z",
+        "packages_confirmed_by": "user_0006",
+        "notes": "Morning run",
+        "created_at": "2026-07-02T11:28:04.691Z"
+      },
+      "created_at": "2026-07-02T11:28:04.753Z"
+    },
+    {
+      "id": "audit_0019",
+      "organization_id": "org_demo",
+      "actor_id": "user_0001",
+      "action": "employee_created",
+      "entity_type": "employee",
+      "entity_id": "emp_0007",
+      "before_json": null,
+      "after_json": {
+        "id": "emp_0007",
+        "organization_id": "org_demo",
+        "name": "Sandeep",
+        "phone": "8309587450",
+        "role_type": "owner",
+        "status": "active",
+        "created_at": "2026-07-03T15:23:56.788Z"
+      },
+      "created_at": "2026-07-03T15:23:56.788Z"
+    },
+    {
+      "id": "audit_0020",
+      "organization_id": "org_demo",
+      "actor_id": "user_0001",
+      "action": "user_created",
+      "entity_type": "user",
+      "entity_id": "user_0007",
+      "before_json": null,
+      "after_json": {
+        "id": "user_0007",
+        "organization_id": "org_demo",
+        "name": "Sandeep",
+        "login": "ironman70579@gmail.com",
+        "password_hash": "[hidden]",
+        "role": "owner",
+        "employee_id": "emp_0007",
+        "active": true,
+        "created_at": "2026-07-03T15:23:56.814Z"
+      },
+      "created_at": "2026-07-03T15:23:56.814Z"
+    },
+    {
+      "id": "audit_0021",
+      "organization_id": "org_demo",
+      "actor_id": "1750829a-48c9-4c26-90d2-8f8aeab719e2",
+      "action": "user_created",
+      "entity_type": "user",
+      "entity_id": "user_0008",
+      "before_json": null,
+      "after_json": {
+        "id": "user_0008",
+        "organization_id": "org_demo",
+        "name": "Ramesh",
+        "login": "ramesh@gmail.com",
+        "password_hash": "[hidden]",
+        "role": "supervisor",
+        "employee_id": "c3775651-4f82-440c-8522-dd15304b4c85",
+        "active": true,
+        "created_at": "2026-07-03T15:25:18.713Z"
+      },
+      "created_at": "2026-07-03T15:25:18.714Z"
+    }
+  ]
+}
